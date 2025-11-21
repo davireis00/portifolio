@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio profissional de Davi Reis — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por desenvolvimento web e inteligência artificial." />
+  <meta name="description" content="Portfólio profissional de Davi Reis — estudante de Análise e Desenvolvimento de Sistemas." />
   <meta name="author" content="Davi Reis" />
   <title>Davi Reis | Portfólio</title>
   <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -12,122 +12,148 @@
 </head>
 
 <body>
-  <header class="cabecalho" id="cabecalho">
-    <div class="container">
-      <a href="#" class="logo">Davi Reis</a>
-      <nav class="navegacao">
-        <ul>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#curriculo">Currículo</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#certificados">Certificados</a></li>
-          <li><a href="#contato">Contato</a></li>
+
+<header class="cabecalho" id="cabecalho">
+  <div class="container">
+    <a href="#" class="logo">Davi Reis</a>
+    <nav class="navegacao">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#curriculo">Currículo</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#certificados">Certificados</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-conteudo">
+    <div class="hero-texto">
+      <h1><span class="nome">Olá, sou o Davi Reis</span><span class="subtitulo">Desenvolvimento de Software</span></h1>
+      <p class="destaque">Profissional em formação com experiência em desenvolvimento web, banco de dados e estudos em inteligência artificial. Foco em construir soluções eficientes e escaláveis.</p>
+    </div>
+
+    <div class="hero-imagem">
+      <img src="assets/foto-perfil.jpg" alt="Foto de Davi Reis" class="avatar">
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="secao estreito container">
+  <h2 class="titulo-secao">Sobre Mim</h2>
+  <p>Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> e <strong>técnico em informática</strong>.</p>
+  <p>Gosto de estudar tecnologias, desenvolver projetos e evoluir constantemente. Fora da área de TI, pratico <strong>academia</strong> e <strong>jiu-jitsu</strong>, que reforçam minha disciplina e foco.</p>
+</section>
+
+<hr class="divisor" />
+
+<section id="curriculo" class="secao estreito container">
+  <h2 class="titulo-secao">Currículo</h2>
+
+  <h3>Formação Acadêmica</h3>
+  <ul class="lista-limpa">
+    <li>Análise e Desenvolvimento de Sistemas — FATEC (2025–2028)</li>
+    <li>Ensino Médio Técnico em Informática — UNIVAP (2022–2024)</li>
+  </ul>
+
+  <div class="curriculo-acoes">
+    <a class="botao primario" href="assets/curriculo-davi-reis.pdf" target="_blank">Ver currículo</a>
+    <a class="botao secundario" href="assets/curriculo-davi-reis.pdf" download>Baixar PDF</a>
+  </div>
+
+  <h3>Competências Técnicas</h3>
+  <ul class="competencias">
+    <li>Python</li>
+    <li>JavaScript</li>
+    <li>HTML5</li>
+    <li>CSS3</li>
+    <li>Node.js</li>
+    <li>Flask</li>
+    <li>MySQL</li>
+    <li>AWS</li>
+    <li>Git</li>
+  </ul>
+
+</section>
+
+<hr class="divisor" />
+
+<section id="projetos" class="secao container">
+  <h2 class="titulo-secao">Projetos</h2>
+
+  <div class="grade-projetos">
+
+    <div class="cartao">
+      <div class="cartao-corpo">
+
+        <h3>Sistema de Controle de Gastos para Obras</h3>
+        <p>Aplicação web feita em Node.js e MySQL, permitindo registrar obras, adicionar gastos e visualizar gráficos dinâmicos.</p>
+        
+        <div class="cartao-acoes">
+          <a href="https://github.com/davireis00/controle-gastos" target="_blank" class="botao secundario">Código</a>
+        </div>
+
+        <div class="galeria-projeto">
+          <img src="assets/dashboard.png" class="imagem-galeria">
+          <img src="assets/meusgastos.png" class="imagem-galeria">
+          <img src="assets/minhasobras.png" class="imagem-galeria">
+          <img src="assets/novogasto.png" class="imagem-galeria">
+        </div>
+
+        <h4 class="titulo-tecnologias">Tecnologias Utilizadas</h4>
+        <ul class="lista-tecnologias">
+          <li>Node.js</li>
+          <li>MySQL</li>
+          <li>JavaScript</li>
+          <li>Chart.js</li>
+          <li>HTML</li>
+          <li>CSS</li>
         </ul>
-      </nav>
-    </div>
-  </header>
 
-  <section class="hero">
-    <div class="container hero-conteudo">
-      <div class="hero-texto">
-        <h1><span class="nome">Olá, sou o Davi Reis</span><span class="subtitulo">Desenvolvimento de Software</span></h1>
-        <p class="destaque">Profissional em formação em Análise e Desenvolvimento de Sistemas e Técnico em Informática, com base sólida em desenvolvimento web e interesse aplicado em inteligência artificial. Foco em construir soluções simples, eficientes e com qualidade.</p>
-        <div class="hero-botoes">
-          <a href="#projetos" class="botao primario">Ver Projetos</a>
-          <a href="#contato" class="botao secundario">Contato</a>
-        </div>
-      </div>
-      <div class="hero-imagem">
-        <img src="assets/foto-perfil.jpg" alt="Foto de Davi Reis" class="avatar">
       </div>
     </div>
-  </section>
 
-  <section id="sobre" class="secao estreito container">
-    <h2 class="titulo-secao">Sobre Mim</h2>
-  </section>
+  </div>
+</section>
 
-  <hr class="divisor" />
+<hr class="divisor" />
 
-  <section id="curriculo" class="secao estreito container">
-    <h2 class="titulo-secao">Currículo</h2>
+<section id="certificados" class="secao container">
+  <h2 class="titulo-secao">Certificados</h2>
 
-    <h3>Formação Acadêmica</h3>
-    <ul class="lista-limpa">
-      <li>Análise e Desenvolvimento de Sistemas — FATEC (2025–2028)</li>
-      <li>Ensino Médio Técnico em Informática — UNIVAP (2022–2024)</li>
-    </ul>
-
-    <div class="curriculo-acoes">
-      <a class="botao primario" href="assets/curriculo-davi-reis.pdf" target="_blank">Ver currículo</a>
-      <a class="botao secundario" href="assets/curriculo-davi-reis.pdf" download>Baixar PDF</a>
-    </div>
-
-    <h3>Competências Técnicas</h3>
-    <ul class="competencias">
-      <li>Python</li>
-      <li>JavaScript</li>
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>Node.js</li>
-      <li>Flask</li>
-      <li>MySQL</li>
-      <li>AWS</li>
-      <li>Git</li>
-    </ul>
-
-  </section>
-
-  <hr class="divisor" />
-
-  <section id="projetos" class="secao container">
-    <h2 class="titulo-secao">Projetos</h2>
-    <div class="grade-projetos">
-      <div class="cartao">
-        <div class="cartao-capa" style="background-image: url('assets/projeto1.jpg');"></div>
-        <div class="cartao-corpo">
-          <h3>Sistema de Gestão de Tarefas</h3>
-          <p>Aplicação web para organização e colaboração em tarefas, com autenticação e interface enxuta voltada à produtividade.</p>
-          <p><strong>Tecnologias:</strong> Node.js, Express, MongoDB, HTML, CSS, JavaScript</p>
-        </div>
-        <div class="cartao-rodape">
-          <a href="#" class="botao pequeno primario">Demo</a>
-          <a href="#" class="botao pequeno secundario">GitHub</a>
+  <div class="grade-projetos">
+    <div class="cartao">
+      <div class="cartao-corpo">
+        <h3>Linux Essentials</h3>
+        <p>Fundamentos do sistema operacional Linux, comandos essenciais e administração básica.</p>
+        <div class="cartao-acoes">
+          <a href="assets/CertificadoLinux.pdf" target="_blank" class="botao secundario">Ver Certificado</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <hr class="divisor" />
+<hr class="divisor" />
 
-  <section id="certificados" class="secao container">
-    <h2 class="titulo-secao">Certificados</h2>
-    <div class="grade-projetos">
-      <div class="cartao">
-        <div class="cartao-corpo">
-          <h3>Linux Essentials</h3>
-          <p>Fundamentos do sistema operacional Linux, comandos essenciais de terminal e noções de administração de sistemas.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="contato" class="secao estreito container">
+  <h2 class="titulo-secao">Contato</h2>
+  <p>Aberto a oportunidades e colaborações.</p>
 
-  <hr class="divisor" />
+  <div class="botoes-contato">
+    <a href="mailto:davireiszk@gmail.com" class="botao primario">E-mail</a>
+    <a href="https://www.linkedin.com/in/davi-reis-471606384/" target="_blank" class="botao secundario">LinkedIn</a>
+    <a href="https://github.com/davireis00" target="_blank" class="botao secundario">GitHub</a>
+  </div>
+</section>
 
-  <section id="contato" class="secao estreito container">
-    <h2 class="titulo-secao">Contato</h2>
-    <p>Aberto a oportunidades e colaborações. Entre em contato para conversarmos sobre projetos e ideias.</p>
-    <div class="botoes-contato">
-      <a href="mailto:davireiszk@gmail.com" class="botao primario">E-mail</a>
-      <a href="https://www.linkedin.com/in/davi-reis-471606384/" target="_blank" class="botao secundario">LinkedIn</a>
-      <a href="https://github.com/davireis00" target="_blank" class="botao secundario">GitHub</a>
-    </div>
-  </section>
+<footer class="rodape">
+  <div class="container">
+    <p>© 2025 Davi Reis</p>
+  </div>
+</footer>
 
-  <footer class="rodape">
-    <div class="container">
-      <p>© 2025 Davi Reis</p>
-    </div>
-  </footer>
 </body>
 </html>
